@@ -52,7 +52,9 @@ name="platform-booking-$(date -u +%Y%m%dT%H%M%SZ).dump"
 file="$backups/$name"
 check="platform-booking-backup-check-$$"
 cleanup() {
-  docker rm -f "$check" >/dev/null 2>&1 || true
+  # -v: the check's postgres keeps its data in an anonymous volume, a full
+  # copy of the database that would otherwise stay on the disk every night
+  docker rm -f -v "$check" >/dev/null 2>&1 || true
   rm -f "$file.part"
 }
 trap cleanup EXIT
