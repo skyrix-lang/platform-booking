@@ -4755,9 +4755,9 @@ __metadata:
   linkType: hard
 
 "nodemailer@npm:^10.5.0":
-  version: 10.6.1
-  resolution: "nodemailer@npm:10.6.1"
-  checksum: 10c0/a050116bf03e84cfd1d391ae010f8f5067c8caaab9e908bbf7e3b2de49e7d6471fa739c8a126c3ea57fa927c962c7533848d22df0641f3b7c64ec2c5f888ae92
+  version: 10.6.2
+  resolution: "nodemailer@npm:10.6.2"
+  checksum: 10c0/10fa68112e6095e76da2591c46ee9af0011004cdd992502d4d31033973709a1049146c4257306911aafbbada52c91540c415d5cce191a8f5ebee028d6a88087d
   languageName: node
   linkType: hard
 
@@ -5761,9 +5761,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.0.2
-  resolution: "tar@npm:8.0.2"
-  checksum: 10c0/fbdf2240bbcf40e8a04a33f5ce5a0de51265bebc09a6a9fdefe913cd0ed15b26d7144d94fb5f535d8b2f1ab6a122b492b197310f533a73c9d5e7aee040a33157
+  version: 8.0.3
+  resolution: "tar@npm:8.0.3"
+  checksum: 10c0/6d7653252422b4fd9b0964d2f4880abf605ca180cd9391765cc373d99af2569fe4e8a59c8b8ba85a9ac6fae3c6c905889cbab19c164385ffa6a02b86a2595614
   languageName: node
   linkType: hard
 
