@@ -117,7 +117,7 @@ public: it isn't a deployment.
 
 Off until a project turns it on: the starter ships the scripts, and nothing
 deploys anywhere until you run `yarn deploy` or set the Deploy workflow's
-`DEPLOY_SSH` variable. [docs/auto-deploy.md](auto-deploy.md) is the
+`DEPLOY` variable to `on`. [docs/auto-deploy.md](auto-deploy.md) is the
 step-by-step setup (Claude can follow it).
 
 > **Not wired up in this project yet.** The scripts below come from the
@@ -239,8 +239,8 @@ called by the nightly once its checks are done (docs/development.md, "The
 nightly"): it deploys the commit the nightly checked if every check passed
 and the server doesn't run it yet, and otherwise backs the database up. **Run workflow** in the Actions tab
 deploys `main` at once. It does nothing, in the starter and in any project,
-until the `DEPLOY_SSH` repository variable is set. Turning it on (a deploy
-key, the `production` environment, two secrets and a variable):
+until the `DEPLOY` repository variable is `on`. Turning it on (a deploy
+key, the `production` environment, its secrets and that variable):
 [docs/auto-deploy.md](auto-deploy.md).
 
 ## Logs
